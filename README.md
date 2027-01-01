@@ -2,10 +2,17 @@
 
 ## About the Project
 
-JobTrack is a MERN Stack web application developed to help job seekers manage and track their job applications in one place.
+JobTrack is a job application tracking web application
+developed using the MERN stack.
 
-Users can add, view, update, delete, search, and filter job applications. The application provides a dashboard to monitor job application statistics and progress.
+It helps users manage and track their job applications
+in one place. Users can add new applications and view
+their application details through a simple dashboard.
 
+## Purpose
+
+The main purpose of JobTrack is to make job application
+management easier and more organized.
 ## Technologies Used
 
 ### Frontend
@@ -163,3 +170,34 @@ git add README.md
 - server – Backend application
 - screenshots – Project screenshots
 - README.md – Project documentation
+## Installation and Setup
+
+### 1. Clone the Repository
+
+git clone https://github.com/tigalathippashivani-design/JobTrack.git
+
+### 2. Open the Project
+
+cd JobTrack
+
+### 3. Setup Backend
+
+cd server
+
+npm install
+
+### 4. Start Backend
+
+npm start
+
+### 5. Setup Frontend
+
+Open another terminal:
+
+cd JobTrack/client
+
+npm install
+
+### 6. Start Frontend
+
+npm run dev
