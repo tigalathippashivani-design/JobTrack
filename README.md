@@ -1,3 +1,46 @@
+# JobTrack – Job Application Tracker
+
+## About the Project
+
+JobTrack is a MERN Stack web application developed to help job seekers manage and track their job applications in one place.
+
+Users can add, view, update, delete, search, and filter job applications. The application provides a dashboard to monitor job application statistics and progress.
+
+## Technologies Used
+
+### Frontend
+- React.js
+- Vite
+- HTML
+- CSS
+- JavaScript
+- Axios
+
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- MongoDB
+
+### Tools
+- Visual Studio Code
+- Git
+- GitHub
+- Postman
+
+## Features
+
+- Add new job applications.
+- View all saved job applications.
+- Update application details.
+- Change application status.
+- Delete job applications.
+- Search job applications.
+- Filter applications by status.
+- Dashboard with application statistics.
+- Store application details in MongoDB.
+
 ## Application Screenshots
 
 ### Dashboard
@@ -8,3 +51,74 @@
 
 ### Add Application
 ![Add Application](./screenshots/add-application.png)
+
+## Project Structure
+
+    JobTrack/
+    ├── client/
+    ├── server/
+    ├── screenshots/
+    │   ├── dashboard.png
+    │   ├── applications-list.png
+    │   └── add-application.png
+    ├── .gitignore
+    └── README.md
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+    git clone https://github.com/tigalathippashivani-design/JobTrack.git
+
+### 2. Navigate to the Project
+
+    cd JobTrack
+
+### 3. Install Backend Dependencies
+
+    cd server
+    npm install
+
+### 4. Configure Environment Variables
+
+Create a .env file inside the server folder.
+
+    PORT=5000
+    MONGO_URI=your_mongodb_connection_string
+
+### 5. Start the Backend
+
+Run the start command configured in server/package.json.
+
+### 6. Install Frontend Dependencies
+
+Open another terminal.
+
+    cd JobTrack/client
+    npm install
+
+### 7. Start the Frontend
+
+    npm run dev
+
+## Application URLs
+
+- Frontend: http://localhost:5173
+- Backend: http://localhost:5000
+
+## Future Enhancements
+
+- User authentication and authorization.
+- Interview scheduling and reminders.
+- Email notifications.
+- Advanced application analytics.
+- Job application reports.
+
+## Author
+
+JobTrack – Job Application Tracker
+
+GitHub Repository:
+
+https://github.com/tigalathippashivani-design/JobTrack
+git add README.md
