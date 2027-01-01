@@ -122,3 +122,13 @@ GitHub Repository:
 
 https://github.com/tigalathippashivani-design/JobTrack
 git add README.md
+## Application Screenshots
+
+### Dashboard
+![Dashboard](https://raw.githubusercontent.com/tigalathippashivani-design/JobTrack/main/screenshots/dashboard.png)
+
+### Applications List
+![Applications List](https://raw.githubusercontent.com/tigalathippashivani-design/JobTrack/main/screenshots/applications-list.png)
+
+### Add Application
+![Add Application](https://raw.githubusercontent.com/tigalathippashivani-design/JobTrack/main/screenshots/add-application.png)
