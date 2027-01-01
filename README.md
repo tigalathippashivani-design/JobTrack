@@ -124,11 +124,11 @@ https://github.com/tigalathippashivani-design/JobTrack
 git add README.md
 ## Application Screenshots
 
-### Dashboard
-![Dashboard](https://raw.githubusercontent.com/tigalathippashivani-design/JobTrack/main/screenshots/dashboard.png)
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.png)
 
-### Applications List
-![Applications List](https://raw.githubusercontent.com/tigalathippashivani-design/JobTrack/main/screenshots/applications-list.png)
+### 2. Add Application
+![Add Application](screenshots/add-application.png)
 
-### Add Application
-![Add Application](https://raw.githubusercontent.com/tigalathippashivani-design/JobTrack/main/screenshots/add-application.png)
+### 3. Applications List
+![Applications List](screenshots/applications-list.png)
