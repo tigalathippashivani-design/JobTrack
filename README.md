@@ -47,6 +47,13 @@ management easier and more organized.
 - Filter applications by status.
 - Dashboard with application statistics.
 - Store application details in MongoDB.
+## Project Highlights
+
+- Full-stack web application.
+- REST API integration between frontend and backend.
+- Job application management.
+- Responsive and simple user interface.
+- Organized project structure.
 
 ## Application Screenshots
 
@@ -201,3 +208,10 @@ npm install
 ### 6. Start Frontend
 
 npm run dev
+## Future Enhancements
+
+- User login and registration.
+- Search and filter job applications.
+- Application status tracking.
+- Dashboard analytics.
+- Email notifications.
