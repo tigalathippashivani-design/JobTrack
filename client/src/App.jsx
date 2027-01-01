@@ -21,20 +21,19 @@ function App() {
   const API_URL = "http://localhost:5000/api/jobs";
 
   // Search and filter applications
-  const filteredJobs = jobs.filter((job) => {
-    const search = searchTerm.toLowerCase();
+const filteredJobs = jobs.filter((job) => {
+  const search = searchTerm.toLowerCase();
 
-    const matchesSearch =
-      job.companyName.toLowerCase().includes(search) ||
-      job.jobRole.toLowerCase().includes(search) ||
-      job.location.toLowerCase().includes(search);
+  const matchesSearch =
+    (job.companyName || "").toLowerCase().includes(search) ||
+    (job.jobRole || "").toLowerCase().includes(search) ||
+    (job.location || "").toLowerCase().includes(search);
 
-    const matchesStatus =
-      statusFilter === "All" || job.status === statusFilter;
+  const matchesStatus =
+    statusFilter === "All" || job.status === statusFilter;
 
-    return matchesSearch && matchesStatus;
-  });
-
+  return matchesSearch && matchesStatus;
+});
   // Dashboard statistics
   const totalJobs = jobs.length;
 
