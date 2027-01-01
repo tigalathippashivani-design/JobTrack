@@ -132,3 +132,34 @@ git add README.md
 
 ### 3. Applications List
 ![Applications List](screenshots/applications-list.png)
+## Features
+
+- Add new job applications.
+- View all submitted applications.
+- Track application details.
+- Store company name, job role, location and salary.
+- Manage job application records.
+- User-friendly dashboard.
+
+## Technologies Used
+
+### Frontend
+- React.js
+- HTML
+- CSS
+- JavaScript
+- Axios
+
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- MongoDB
+
+## Project Structure
+
+- client – Frontend application
+- server – Backend application
+- screenshots – Project screenshots
+- README.md – Project documentation
